@@ -1,5 +1,7 @@
 # Thermospheric Density Forecasting Baseline
 
+[![Interactive Dashboard](https://img.shields.io/badge/Interactive_Dashboard-Open_Live-2563eb?style=for-the-badge&logo=plotly&logoColor=white)](https://javedlm.github.io/Thermospheric-Density-Forecasting/)
+
 A reproducible, Colab-first retrospective study of three-hour-ahead thermospheric neutral density forecasting along CHAMP's trajectory under changing orbital and geomagnetic conditions, connecting aerospace drag modeling with adaptive industrial electric load forecasting under concept drift.
 
 ## Forecasting task
@@ -24,11 +26,17 @@ Common cohort (`zero_delay`, `lstm_common`): **6,947 intervals**, including **34
 * **Driver reporting delay matters (`delay3h`):** Under a 3-hour geomagnetic delay, LSTM still leads overall log-RMSE (`0.036338`) and overtakes online ARF on overall MAE (`1.066e-13` vs. `1.078e-13`), while online ARF's storm log-RMSE (`0.139590`) becomes statistically worse than its frozen counterpart (`0.135414`).
 * **Empirical physics benchmark (`known_trajectory`):** Evaluated separately on recorded future sample points (`7,147` intervals, `38` storm intervals), causal online EWMA calibration cuts NRLMSISE-00 overall log-RMSE by **84.0%** (`0.472212` -> `0.075327`, vs. 50.4% for fixed pretest calibration), though it still trails short-term Persistence (`0.038467`).
 
-![Primary comparison](results/figures/primary_model_comparison.png)
+### Key Visualizations
 
-![Error versus activity](results/figures/error_vs_kp.png)
+> **[Open the Interactive Results Dashboard](https://javedlm.github.io/Thermospheric-Density-Forecasting/)** for hover readouts, regime comparisons, and the full canonical holdout metrics table (generated reproducibly via `python scripts/build_visualizations.py`).
 
-![Nominal paired 7-day bootstrap intervals](results/figures/paired_uncertainty.png)
+![Primary 3-hour forecast benchmark](results/figures/fig1_competitive_models.png)
+
+![Known-trajectory NRLMSISE-00 calibration and bias](results/figures/fig2_nrlmsis_calibration.png)
+
+![Paired 7-day block-bootstrap 95% confidence intervals](results/figures/fig3_paired_bootstrap.png)
+
+![Orbital decay and Gradient Boosting extrapolation ceiling](results/figures/fig4_orbital_shift_and_gb_ceiling.png)
 
 ## Method
 
