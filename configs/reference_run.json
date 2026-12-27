@@ -1,0 +1,55 @@
+{
+  "files": {
+    "block_counts": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/uncertainty/8f7817296a9a/block_counts.csv",
+      "sha256": "53a42939c1566758814d2fc04bcc36b007d2d118b8f8da4df68db080f5528a5e"
+    },
+    "block_sensitivity": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/uncertainty/8f7817296a9a/block_length_sensitivity_summary.csv",
+      "sha256": "780f62d3d68927809535ab44c3c10cfe9b7c83e845f6ca4a5039b5dba3b2463e"
+    },
+    "density_ranges": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/boosting_range_audit/density_ranges.csv",
+      "sha256": "9925cedc8817e1658c9cb7766c7b54468e8cf92f15145109cb7b251d30623172"
+    },
+    "feature_ranges": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/boosting_range_audit/feature_ranges.csv",
+      "sha256": "032bc16a016bcbb3b2f79bf7790db1508c7c78acdaa98208d6e86d73f065c097"
+    },
+    "inventory": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/model_inventory.json",
+      "sha256": "9818e51f322806acc0143a5b83a54b7405f2c441ebf417293766c38d781f0623"
+    },
+    "orbital_shift_figure": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/boosting_range_audit/monthly_density_and_altitude.png",
+      "sha256": "cef76ea803cfe9f0c4f31a283bf2b592e67dc0a27bfd1c315f396aa512428fb6"
+    },
+    "paired_intervals": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/uncertainty/8f7817296a9a/paired_intervals.csv",
+      "sha256": "84881499dfb93a49aa181e0a0431fee33261c44a3ff698cf37087bf28b4b449a"
+    },
+    "protocol": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/protocol.json",
+      "sha256": "f5f44a9b546a1804ec1ca4013604cc8dd3f578a8c7af04fef432ab7c5a2b5187"
+    },
+    "scoring_manifest": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/scoring_manifest.json",
+      "sha256": "3fe376aa0cc383ec3c21544bba7f6d6f1b76ce05435a6a2639b7c1ba3eb7ffdd"
+    },
+    "test_counts": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/test_counts.csv",
+      "sha256": "8616859ceed8f0ca30ea0e17c400ac1ef4d0fa376026f3779ca542cc6eb98c56"
+    },
+    "test_metrics": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/test_metrics.csv",
+      "sha256": "4315727641c1c102f8fe4f82d85fefc5d168f2d45d163f3805c16cf55b38fbb9"
+    },
+    "uncertainty_config": {
+      "path": "results/solar_qc_v2/95b32c9fd68010aa/final_test/c69fb7bba0d47633/evaluation/67fa0df27f1f/uncertainty/8f7817296a9a/analysis_config.json",
+      "sha256": "112edcf8fee6da7d7b64ef94c3fc27a1c9b63374eb4981aa42d6a018548ed928"
+    }
+  },
+  "recorded_data_root": "/content/drive/MyDrive/CHAMP_Dataset",
+  "reference_protocol_id": "c69fb7bba0d47633",
+  "schema_version": 1
+}

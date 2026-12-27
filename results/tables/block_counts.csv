@@ -1,0 +1,10 @@
+block_days,regime,n_forecasts,occupied_blocks
+3,All,6947,312
+3,Non-storm,6913,312
+3,Storm,34,16
+7,All,6947,140
+7,Non-storm,6913,140
+7,Storm,34,15
+14,All,6947,70
+14,Non-storm,6913,70
+14,Storm,34,14

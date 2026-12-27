@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Thermospheric Density Forecasting from Solar and Geomagnetic Drivers (CHAMP)"
+message: "If you use this codebase or evaluation protocol, please cite it as below."
+type: software
+authors:
+  - family-names: "Khan"
+    given-names: "Javed"
+repository-code: "https://github.com/JavedLm/Thermospheric-Density-Forecasting"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-27"
+keywords:
+  - thermospheric density forecasting
+  - CHAMP
+  - space weather
+  - NRLMSISE-00
+  - LSTM
+  - Adaptive Random Forest
+  - concept drift

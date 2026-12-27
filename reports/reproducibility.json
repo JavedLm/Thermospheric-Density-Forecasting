@@ -1,0 +1,518 @@
+{
+  "checks": [
+    {
+      "check": "delay3h/arf/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "delay3h/arf/arf_frozen_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.03,
+      "check": "delay3h/arf/arf_online_log_rho",
+      "max_absolute_difference": 0.028666481674029853,
+      "note": "Scoped tolerance for ADWIN-coupled delay3h online ARF replay.",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "delay3h/arf/arf_frozen_rho_kg_m3",
+      "max_absolute_difference": 7.754818242684634e-26,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "delay3h/arf/arf_online_rho_kg_m3",
+      "max_absolute_difference": 5.82307118203654e-13,
+      "note": "Scoped tolerance for ADWIN-coupled delay3h online ARF replay.",
+      "rtol": 0.035,
+      "status": "passed"
+    },
+    {
+      "check": "delay3h/arf/trace/updates_used",
+      "status": "passed"
+    },
+    {
+      "check": "delay3h/arf/trace/latest_label_end_utc",
+      "status": "passed"
+    },
+    {
+      "check": "delay3h/arf/trace/test_drift_alarms",
+      "status": "passed"
+    },
+    {
+      "atol": 1.0,
+      "check": "delay3h/arf/trace/test_warning_alarms",
+      "max_absolute_difference": 1.0,
+      "note": "Scoped tolerance for ADWIN-coupled delay3h online ARF replay.",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "delay3h/arf/trace/arf_frozen_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.03,
+      "check": "delay3h/arf/trace/arf_online_log_rho",
+      "max_absolute_difference": 0.028666481674029853,
+      "note": "Scoped tolerance for ADWIN-coupled delay3h online ARF replay.",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "check": "delay3h/lstm_static/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "delay3h/lstm_static/lstm_log_rho",
+      "max_absolute_difference": 2.2351745343485163e-08,
+      "note": "Float32 neural forecast log-scale tolerance.",
+      "rtol": 1e-06,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "delay3h/lstm_static/lstm_rho_kg_m3",
+      "max_absolute_difference": 4.624265875837243e-19,
+      "note": "Float32 neural forecast relative tolerance.",
+      "rtol": 2e-06,
+      "status": "passed"
+    },
+    {
+      "check": "delay3h/tabular_static/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "delay3h/tabular_static/gb_log_rho",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "delay3h/tabular_static/gb_rho_kg_m3",
+      "max_absolute_difference": 1.6155871338926322e-27,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "delay3h/tabular_static/persistence_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "delay3h/tabular_static/persistence_rho_kg_m3",
+      "max_absolute_difference": 2.1406529524077376e-26,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "check": "known_trajectory/nrlmsis/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "known_trajectory/nrlmsis/msis_rho_kg_m3",
+      "max_absolute_difference": 9.693522803355793e-27,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "known_trajectory/nrlmsis/msis_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "check": "known_trajectory/nrlmsis/n_target_samples",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "known_trajectory/nrlmsis/msis_cal_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "known_trajectory/nrlmsis/msis_cal_rho_kg_m3",
+      "max_absolute_difference": 1.5186519058590742e-25,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "known_trajectory/nrlmsis/msis_online_log_rho",
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "known_trajectory/nrlmsis/msis_online_rho_kg_m3",
+      "max_absolute_difference": 1.71252236192619e-25,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "known_trajectory/nrlmsis/trace/bias_used",
+      "max_absolute_difference": 1.3322676295501878e-15,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "check": "known_trajectory/nrlmsis/trace/updates_used",
+      "status": "passed"
+    },
+    {
+      "check": "known_trajectory/nrlmsis/trace/latest_label_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "known_trajectory/nrlmsis/trace/msis_online_log_rho",
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "check": "known_trajectory/tabular_static/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "known_trajectory/tabular_static/gb_log_rho",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "known_trajectory/tabular_static/gb_rho_kg_m3",
+      "max_absolute_difference": 1.6155871338926322e-27,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/arf/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "zero_delay/arf/arf_frozen_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "zero_delay/arf/arf_online_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "zero_delay/arf/arf_frozen_rho_kg_m3",
+      "max_absolute_difference": 2.1002632740604218e-26,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "zero_delay/arf/arf_online_rho_kg_m3",
+      "max_absolute_difference": 2.3426013441443167e-26,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/arf/trace/updates_used",
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/arf/trace/latest_label_end_utc",
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/arf/trace/test_drift_alarms",
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/arf/trace/test_warning_alarms",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "zero_delay/arf/trace/arf_frozen_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "zero_delay/arf/trace/arf_online_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/lstm_static/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "zero_delay/lstm_static/lstm_log_rho",
+      "max_absolute_difference": 2.9802322387695312e-08,
+      "note": "Float32 neural forecast log-scale tolerance.",
+      "rtol": 1e-06,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "zero_delay/lstm_static/lstm_rho_kg_m3",
+      "max_absolute_difference": 6.923198707546009e-19,
+      "note": "Float32 neural forecast relative tolerance.",
+      "rtol": 2e-06,
+      "status": "passed"
+    },
+    {
+      "check": "zero_delay/tabular_static/target_end_utc",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "zero_delay/tabular_static/gb_log_rho",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "zero_delay/tabular_static/gb_rho_kg_m3",
+      "max_absolute_difference": 1.6155871338926322e-27,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-10,
+      "check": "zero_delay/tabular_static/persistence_log_rho",
+      "max_absolute_difference": 1.0658141036401503e-14,
+      "rtol": 1e-10,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "zero_delay/tabular_static/persistence_rho_kg_m3",
+      "max_absolute_difference": 2.1406529524077376e-26,
+      "rtol": 1e-09,
+      "status": "passed"
+    },
+    {
+      "check": "metrics/strict/n_examples",
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "metrics/strict/mae_kg_m3",
+      "max_absolute_difference": 4.721631805264309e-20,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "metrics/strict/rmse_kg_m3",
+      "max_absolute_difference": 7.707664444319976e-20,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "metrics/strict/rmse_log",
+      "max_absolute_difference": 2.6142089881719954e-09,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "metrics/strict/mean_log_error",
+      "max_absolute_difference": 5.177058295946502e-09,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "check": "metrics/delay3h_arf_online/n_examples",
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "metrics/delay3h_arf_online/mae_kg_m3",
+      "max_absolute_difference": 6.308466342066458e-15,
+      "note": "Downstream delay3h ARF online metric row (ADWIN-coupled).",
+      "rtol": 0.07,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0,
+      "check": "metrics/delay3h_arf_online/rmse_kg_m3",
+      "max_absolute_difference": 2.9197999589293894e-15,
+      "note": "Downstream delay3h ARF online metric row (ADWIN-coupled).",
+      "rtol": 0.07,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0005,
+      "check": "metrics/delay3h_arf_online/rmse_log",
+      "max_absolute_difference": 0.00028983603606469455,
+      "note": "Downstream delay3h ARF online log-scale metric/CI (ADWIN-coupled).",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0005,
+      "check": "metrics/delay3h_arf_online/mean_log_error",
+      "max_absolute_difference": 0.00029449729449509965,
+      "note": "Downstream delay3h ARF online log-scale metric/CI (ADWIN-coupled).",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "check": "counts/all_intervals",
+      "status": "passed"
+    },
+    {
+      "check": "counts/non_storm_intervals",
+      "status": "passed"
+    },
+    {
+      "check": "counts/storm_intervals",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/strict/comparison",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/strict/n_forecasts",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/strict/occupied_blocks",
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "bootstrap/strict/delta_log_rmse",
+      "max_absolute_difference": 2.6142089049052686e-09,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "bootstrap/strict/interval_95_low",
+      "max_absolute_difference": 4.7526296231836795e-09,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "atol": 1e-06,
+      "check": "bootstrap/strict/interval_95_high",
+      "max_absolute_difference": 5.399815399941693e-09,
+      "rtol": 1e-05,
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/strict/interval_contains_zero",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/strict/status",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/delay3h_arf_online/comparison",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/delay3h_arf_online/n_forecasts",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/delay3h_arf_online/occupied_blocks",
+      "status": "passed"
+    },
+    {
+      "atol": 0.0005,
+      "check": "bootstrap/delay3h_arf_online/delta_log_rmse",
+      "max_absolute_difference": 0.00013723854238099995,
+      "note": "Downstream delay3h ARF online log-scale metric/CI (ADWIN-coupled).",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0005,
+      "check": "bootstrap/delay3h_arf_online/interval_95_low",
+      "max_absolute_difference": 0.00027885145935799965,
+      "note": "Downstream delay3h ARF online log-scale metric/CI (ADWIN-coupled).",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "atol": 0.0005,
+      "check": "bootstrap/delay3h_arf_online/interval_95_high",
+      "max_absolute_difference": 0.00037154618984249974,
+      "note": "Downstream delay3h ARF online log-scale metric/CI (ADWIN-coupled).",
+      "rtol": 0.0,
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/delay3h_arf_online/interval_contains_zero",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap/delay3h_arf_online/status",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap_counts/n_forecasts",
+      "status": "passed"
+    },
+    {
+      "check": "bootstrap_counts/occupied_blocks",
+      "status": "passed"
+    }
+  ],
+  "forecast_manifest_sha256": "e882d7c0c0527a7db9abe40e314c014a61cb666ca81499bbf4025ebb341a0b30",
+  "fresh_process_workflow_checked": true,
+  "independent_dependency_environment_tested": false,
+  "model_inventory_sha256": "9e1131324895e1f0e9dffac45f0e288ac7bf2f2b7f16459b04508afba1b1c73e",
+  "prepared_manifest_sha256": "c559b9359df7fe412e2dc114c53d459b483b899bac5d8b3dc759c2982d470caf",
+  "reference_files_modified": false,
+  "reference_protocol_id": "c69fb7bba0d47633",
+  "reference_verification": {
+    "fitted_models": 7,
+    "protocol_id": "c69fb7bba0d47633",
+    "registered_files_verified": 84,
+    "scientific_pipeline_reexecuted": false,
+    "scored_forecast_files": 8
+  },
+  "report_manifest_sha256": "6956ce65b18e9d4798773392cf4517247619b077a8c4be9e26d221b1aeeb0748",
+  "status": "passed"
+}

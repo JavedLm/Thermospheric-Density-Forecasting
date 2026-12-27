@@ -1,0 +1,6 @@
+case,cohort,all_intervals,non_storm_intervals,storm_intervals
+zero_delay,full_tabular,7147,7109,38
+zero_delay,lstm_common,6947,6913,34
+delay3h,full_tabular,7147,7109,38
+delay3h,lstm_common,6947,6913,34
+known_trajectory,full_tabular,7147,7109,38

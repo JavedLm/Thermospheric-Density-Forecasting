@@ -1,0 +1,73 @@
+case,block_days,regime,comparison,candidate,reference,n_forecasts,occupied_blocks,delta_log_rmse,interval_95_low,interval_95_high,interval_contains_zero,status
+zero_delay,3,All,LSTM minus GB,lstm,gradient_boosting,6947,312,-0.20877121669921342,-0.2556289790901733,-0.15885439750471797,False,estimated
+zero_delay,3,All,LSTM minus Persistence,lstm,persistence,6947,312,-0.0026898300070932954,-0.003559050588835629,-0.0018781603362402455,False,estimated
+zero_delay,3,All,ARF online minus ARF frozen,arf_online,arf_frozen,6947,312,-0.0014860791028334097,-0.0019942941492720884,-0.0010382264675768203,False,estimated
+zero_delay,3,All,LSTM minus ARF online,lstm,arf_online,6947,312,-0.0006859661870640965,-0.0011661209553270793,-0.0002018853290231363,False,estimated
+delay3h,3,All,LSTM minus GB,lstm,gradient_boosting,6947,312,-0.20122927299752053,-0.24769808261532736,-0.1518988853925707,False,estimated
+delay3h,3,All,LSTM minus Persistence,lstm,persistence,6947,312,-0.0020529939956886456,-0.0026120876200845435,-0.001563874838403831,False,estimated
+delay3h,3,All,ARF online minus ARF frozen,arf_online,arf_frozen,6947,312,-0.0006622054363489005,-0.0008988751755972376,-0.00043674289265451216,False,estimated
+delay3h,3,All,LSTM minus ARF online,lstm,arf_online,6947,312,-0.0009719764782912879,-0.00131852965483064,-0.0006411399053246687,False,estimated
+zero_delay,3,Non-storm,LSTM minus GB,lstm,gradient_boosting,6913,312,-0.20656401103269947,-0.25086584106140325,-0.1559282780914412,False,estimated
+zero_delay,3,Non-storm,LSTM minus Persistence,lstm,persistence,6913,312,-0.0021961644157734023,-0.0029077657283918213,-0.0015552860824582832,False,estimated
+zero_delay,3,Non-storm,ARF online minus ARF frozen,arf_online,arf_frozen,6913,312,-0.0015420658623861994,-0.002032179744984404,-0.001077924364677141,False,estimated
+zero_delay,3,Non-storm,LSTM minus ARF online,lstm,arf_online,6913,312,-0.00047463665032449615,-0.0008854592082485598,-7.763979454793589e-05,False,estimated
+delay3h,3,Non-storm,LSTM minus GB,lstm,gradient_boosting,6913,312,-0.1992414656846527,-0.24329263270175577,-0.1490102051932939,False,estimated
+delay3h,3,Non-storm,LSTM minus Persistence,lstm,persistence,6913,312,-0.0019137302801745665,-0.0023916548801482273,-0.00145254642182015,False,estimated
+delay3h,3,Non-storm,ARF online minus ARF frozen,arf_online,arf_frozen,6913,312,-0.0007640718352534756,-0.001012364515172404,-0.0005395481764658213,False,estimated
+delay3h,3,Non-storm,LSTM minus ARF online,lstm,arf_online,6913,312,-0.000956164227845481,-0.0012509846668505727,-0.0006612098109122768,False,estimated
+zero_delay,3,Storm,LSTM minus GB,lstm,gradient_boosting,34,16,-0.4852810006200854,-0.7339031556370192,-0.12243514035970868,False,estimated
+zero_delay,3,Storm,LSTM minus Persistence,lstm,persistence,34,16,-0.032637349076833855,-0.053325272193844975,-0.016922200512819927,False,estimated
+zero_delay,3,Storm,ARF online minus ARF frozen,arf_online,arf_frozen,34,16,0.00035652607245567625,-0.0017628625591640545,0.0031684506507676648,True,estimated
+zero_delay,3,Storm,LSTM minus ARF online,lstm,arf_online,34,16,-0.013606021504657922,-0.024939896469605115,-0.0042035755650402205,False,estimated
+delay3h,3,Storm,LSTM minus GB,lstm,gradient_boosting,34,16,-0.4648795827188824,-0.7209775735216377,-0.09674784507516992,False,estimated
+delay3h,3,Storm,LSTM minus Persistence,lstm,persistence,34,16,-0.011420660941318855,-0.02427672099022774,-0.0006963536369475806,False,estimated
+delay3h,3,Storm,ARF online minus ARF frozen,arf_online,arf_frozen,34,16,0.004176407330516302,0.0009081217410939754,0.0076661762501302666,False,estimated
+delay3h,3,Storm,LSTM minus ARF online,lstm,arf_online,34,16,-0.0028101370144451854,-0.013493033755365778,0.007531879424074119,True,estimated
+zero_delay,7,All,LSTM minus GB,lstm,gradient_boosting,6947,140,-0.20877121669921342,-0.2773218209372695,-0.12982916400939798,False,estimated
+zero_delay,7,All,LSTM minus Persistence,lstm,persistence,6947,140,-0.0026898300070932954,-0.003482279806499751,-0.0019464674126937749,False,estimated
+zero_delay,7,All,ARF online minus ARF frozen,arf_online,arf_frozen,6947,140,-0.0014860791028334167,-0.00212228256133428,-0.0009109317491711162,False,estimated
+zero_delay,7,All,LSTM minus ARF online,lstm,arf_online,6947,140,-0.0006859661870640896,-0.0011688005430072193,-0.00021395050375933424,False,estimated
+delay3h,7,All,LSTM minus GB,lstm,gradient_boosting,6947,140,-0.2012292729975205,-0.2689030687731426,-0.12312093334836963,False,estimated
+delay3h,7,All,LSTM minus Persistence,lstm,persistence,6947,140,-0.0020529939956886387,-0.002564980527186812,-0.0015885894446731452,False,estimated
+delay3h,7,All,ARF online minus ARF frozen,arf_online,arf_frozen,6947,140,-0.0006622054363488658,-0.00092759446854248,-0.00040613610434300806,False,estimated
+delay3h,7,All,LSTM minus ARF online,lstm,arf_online,6947,140,-0.000971976478291281,-0.0013138572554312184,-0.0006374262376451537,False,estimated
+zero_delay,7,Non-storm,LSTM minus GB,lstm,gradient_boosting,6913,140,-0.20656401103269947,-0.2776041882713431,-0.13184002786595805,False,estimated
+zero_delay,7,Non-storm,LSTM minus Persistence,lstm,persistence,6913,140,-0.002196164415773409,-0.002868325108452358,-0.001549280322390944,False,estimated
+zero_delay,7,Non-storm,ARF online minus ARF frozen,arf_online,arf_frozen,6913,140,-0.0015420658623861855,-0.002211670309258839,-0.000963501296178879,False,estimated
+zero_delay,7,Non-storm,LSTM minus ARF online,lstm,arf_online,6913,140,-0.00047463665032451,-0.0009063273175319647,-4.649275469642978e-05,False,estimated
+delay3h,7,Non-storm,LSTM minus GB,lstm,gradient_boosting,6913,140,-0.1992414656846527,-0.2691724179414462,-0.12498329204203788,False,estimated
+delay3h,7,Non-storm,LSTM minus Persistence,lstm,persistence,6913,140,-0.0019137302801745595,-0.002354587595547127,-0.001476209565243705,False,estimated
+delay3h,7,Non-storm,ARF online minus ARF frozen,arf_online,arf_frozen,6913,140,-0.0007640718352534409,-0.001039296908167232,-0.0005028537819466004,False,estimated
+delay3h,7,Non-storm,LSTM minus ARF online,lstm,arf_online,6913,140,-0.000956164227845481,-0.001261666260374528,-0.0006622773142915381,False,estimated
+zero_delay,7,Storm,LSTM minus GB,lstm,gradient_boosting,34,15,-0.4852810006200854,-0.7420743310247553,-0.12407755642737148,False,estimated
+zero_delay,7,Storm,LSTM minus Persistence,lstm,persistence,34,15,-0.032637349076833855,-0.05271320969067317,-0.017011410549145584,False,estimated
+zero_delay,7,Storm,ARF online minus ARF frozen,arf_online,arf_frozen,34,15,0.00035652607245567625,-0.0017850263067576665,0.0031274450382292773,True,estimated
+zero_delay,7,Storm,LSTM minus ARF online,lstm,arf_online,34,15,-0.013606021504657922,-0.02484840811481632,-0.004609548065392605,False,estimated
+delay3h,7,Storm,LSTM minus GB,lstm,gradient_boosting,34,15,-0.4648795827188824,-0.727783192767895,-0.09412748882925699,False,estimated
+delay3h,7,Storm,LSTM minus Persistence,lstm,persistence,34,15,-0.011420660941318855,-0.02441318661701743,-0.0007010865755356725,False,estimated
+delay3h,7,Storm,ARF online minus ARF frozen,arf_online,arf_frozen,34,15,0.004176407330516302,0.0009561889872791544,0.007497251198771967,False,estimated
+delay3h,7,Storm,LSTM minus ARF online,lstm,arf_online,34,15,-0.0028101370144451854,-0.013619796699727887,0.008132902576910074,True,estimated
+zero_delay,14,All,LSTM minus GB,lstm,gradient_boosting,6947,70,-0.2087712166992134,-0.2945924622933787,-0.11252926595272846,False,estimated
+zero_delay,14,All,LSTM minus Persistence,lstm,persistence,6947,70,-0.0026898300070932885,-0.0035051995057151855,-0.0019014063948212994,False,estimated
+zero_delay,14,All,ARF online minus ARF frozen,arf_online,arf_frozen,6947,70,-0.0014860791028334097,-0.002373939885075974,-0.0007406123979026016,False,estimated
+zero_delay,14,All,LSTM minus ARF online,lstm,arf_online,6947,70,-0.0006859661870640965,-0.0012314041541324726,-0.00013721708519409768,False,estimated
+delay3h,14,All,LSTM minus GB,lstm,gradient_boosting,6947,70,-0.2012292729975205,-0.2866474605948215,-0.10592089339449137,False,estimated
+delay3h,14,All,LSTM minus Persistence,lstm,persistence,6947,70,-0.0020529939956886456,-0.002581158554573791,-0.001574948945029918,False,estimated
+delay3h,14,All,ARF online minus ARF frozen,arf_online,arf_frozen,6947,70,-0.0006622054363488727,-0.0009814212611025449,-0.0003592630878888883,False,estimated
+delay3h,14,All,LSTM minus ARF online,lstm,arf_online,6947,70,-0.0009719764782912879,-0.001327357139106337,-0.0006085613787211976,False,estimated
+zero_delay,14,Non-storm,LSTM minus GB,lstm,gradient_boosting,6913,70,-0.20656401103269947,-0.2948868771777416,-0.10563691873622154,False,estimated
+zero_delay,14,Non-storm,LSTM minus Persistence,lstm,persistence,6913,70,-0.0021961644157734023,-0.002915062094697102,-0.0015087694071034027,False,estimated
+zero_delay,14,Non-storm,ARF online minus ARF frozen,arf_online,arf_frozen,6913,70,-0.0015420658623861924,-0.002481670751181331,-0.0007793823354688035,False,estimated
+zero_delay,14,Non-storm,LSTM minus ARF online,lstm,arf_online,6913,70,-0.00047463665032449615,-0.0009678125535214178,-1.4477978253411552e-05,False,estimated
+delay3h,14,Non-storm,LSTM minus GB,lstm,gradient_boosting,6913,70,-0.19924146568465267,-0.28538815363061376,-0.09882468671576833,False,estimated
+delay3h,14,Non-storm,LSTM minus Persistence,lstm,persistence,6913,70,-0.0019137302801745526,-0.0024014906293047976,-0.001474848960084942,False,estimated
+delay3h,14,Non-storm,ARF online minus ARF frozen,arf_online,arf_frozen,6913,70,-0.0007640718352534617,-0.0011000549422911035,-0.00044775027107586473,False,estimated
+delay3h,14,Non-storm,LSTM minus ARF online,lstm,arf_online,6913,70,-0.0009561642278454671,-0.001278732456701766,-0.0006321961023598156,False,estimated
+zero_delay,14,Storm,LSTM minus GB,lstm,gradient_boosting,34,14,-0.48528100062008533,-0.7350657727828142,-0.12282269472850195,False,estimated
+zero_delay,14,Storm,LSTM minus Persistence,lstm,persistence,34,14,-0.03263734907683384,-0.0544715860922348,-0.01605385631185741,False,estimated
+zero_delay,14,Storm,ARF online minus ARF frozen,arf_online,arf_frozen,34,14,0.00035652607245567625,-0.0018694957471066566,0.0030830499269939656,True,estimated
+zero_delay,14,Storm,LSTM minus ARF online,lstm,arf_online,34,14,-0.013606021504657909,-0.02530598677897887,-0.003276570921609568,False,estimated
+delay3h,14,Storm,LSTM minus GB,lstm,gradient_boosting,34,14,-0.4648795827188824,-0.7217857239814675,-0.09158989610863828,False,estimated
+delay3h,14,Storm,LSTM minus Persistence,lstm,persistence,34,14,-0.011420660941318855,-0.024989410945752664,-0.0009358425114727802,False,estimated
+delay3h,14,Storm,ARF online minus ARF frozen,arf_online,arf_frozen,34,14,0.004176407330516302,0.0011318735196735972,0.007483366720239393,False,estimated
+delay3h,14,Storm,LSTM minus ARF online,lstm,arf_online,34,14,-0.0028101370144451854,-0.014284810913092812,0.006983292343893925,True,estimated

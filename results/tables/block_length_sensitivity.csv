@@ -1,0 +1,25 @@
+case,regime,comparison,3,7,14,consistent_across_lengths
+delay3h,All,ARF online minus ARF frozen,First model lower error,First model lower error,First model lower error,True
+delay3h,All,LSTM minus ARF online,First model lower error,First model lower error,First model lower error,True
+delay3h,All,LSTM minus GB,First model lower error,First model lower error,First model lower error,True
+delay3h,All,LSTM minus Persistence,First model lower error,First model lower error,First model lower error,True
+delay3h,Non-storm,ARF online minus ARF frozen,First model lower error,First model lower error,First model lower error,True
+delay3h,Non-storm,LSTM minus ARF online,First model lower error,First model lower error,First model lower error,True
+delay3h,Non-storm,LSTM minus GB,First model lower error,First model lower error,First model lower error,True
+delay3h,Non-storm,LSTM minus Persistence,First model lower error,First model lower error,First model lower error,True
+delay3h,Storm,ARF online minus ARF frozen,First model higher error,First model higher error,First model higher error,True
+delay3h,Storm,LSTM minus ARF online,Unresolved,Unresolved,Unresolved,True
+delay3h,Storm,LSTM minus GB,First model lower error,First model lower error,First model lower error,True
+delay3h,Storm,LSTM minus Persistence,First model lower error,First model lower error,First model lower error,True
+zero_delay,All,ARF online minus ARF frozen,First model lower error,First model lower error,First model lower error,True
+zero_delay,All,LSTM minus ARF online,First model lower error,First model lower error,First model lower error,True
+zero_delay,All,LSTM minus GB,First model lower error,First model lower error,First model lower error,True
+zero_delay,All,LSTM minus Persistence,First model lower error,First model lower error,First model lower error,True
+zero_delay,Non-storm,ARF online minus ARF frozen,First model lower error,First model lower error,First model lower error,True
+zero_delay,Non-storm,LSTM minus ARF online,First model lower error,First model lower error,First model lower error,True
+zero_delay,Non-storm,LSTM minus GB,First model lower error,First model lower error,First model lower error,True
+zero_delay,Non-storm,LSTM minus Persistence,First model lower error,First model lower error,First model lower error,True
+zero_delay,Storm,ARF online minus ARF frozen,Unresolved,Unresolved,Unresolved,True
+zero_delay,Storm,LSTM minus ARF online,First model lower error,First model lower error,First model lower error,True
+zero_delay,Storm,LSTM minus GB,First model lower error,First model lower error,First model lower error,True
+zero_delay,Storm,LSTM minus Persistence,First model lower error,First model lower error,First model lower error,True

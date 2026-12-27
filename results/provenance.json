@@ -1,0 +1,16 @@
+{
+  "exported_files": {
+    "results/figures/orbital_shift.png": "cef76ea803cfe9f0c4f31a283bf2b592e67dc0a27bfd1c315f396aa512428fb6",
+    "results/tables/block_counts.csv": "53a42939c1566758814d2fc04bcc36b007d2d118b8f8da4df68db080f5528a5e",
+    "results/tables/block_length_sensitivity.csv": "780f62d3d68927809535ab44c3c10cfe9b7c83e845f6ca4a5039b5dba3b2463e",
+    "results/tables/density_ranges.csv": "9925cedc8817e1658c9cb7766c7b54468e8cf92f15145109cb7b251d30623172",
+    "results/tables/feature_ranges.csv": "032bc16a016bcbb3b2f79bf7790db1508c7c78acdaa98208d6e86d73f065c097",
+    "results/tables/paired_intervals.csv": "84881499dfb93a49aa181e0a0431fee33261c44a3ff698cf37087bf28b4b449a",
+    "results/tables/test_counts.csv": "8616859ceed8f0ca30ea0e17c400ac1ef4d0fa376026f3779ca542cc6eb98c56",
+    "results/tables/test_metrics.csv": "4315727641c1c102f8fe4f82d85fefc5d168f2d45d163f3805c16cf55b38fbb9"
+  },
+  "raw_data_or_model_checkpoints_exported": false,
+  "reference_protocol_id": "c69fb7bba0d47633",
+  "reference_protocol_sha256": "f5f44a9b546a1804ec1ca4013604cc8dd3f578a8c7af04fef432ab7c5a2b5187",
+  "scoring_manifest_sha256": "3fe376aa0cc383ec3c21544bba7f6d6f1b76ce05435a6a2639b7c1ba3eb7ffdd"
+}

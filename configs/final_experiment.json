@@ -1,0 +1,300 @@
+{
+  "data": {
+    "density_product": "CH_DNS_ACC_v02",
+    "density_units": "kg/m3",
+    "input_time_scale": "GPS",
+    "missing_months_in_supplied_copy": [
+      "2005-03",
+      "2005-04",
+      "2005-05",
+      "2005-06"
+    ],
+    "mission": "CHAMP",
+    "nominal_sampling_seconds": 10,
+    "raw_density_subdirectory": "CHAMP_data_v02"
+  },
+  "density_min_coverage": 0.95,
+  "development_periods": {
+    "test": [
+      "2008-01-01",
+      "2011-01-01"
+    ],
+    "train": [
+      "2000-01-01",
+      "2006-01-01"
+    ],
+    "validation": [
+      "2006-01-01",
+      "2008-01-01"
+    ]
+  },
+  "environment_versions": {
+    "astropy": "7.2.2",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "pymsis": "0.13.0",
+    "river": "0.22.0",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "tensorflow": "2.21.0"
+  },
+  "features": {
+    "base_columns": [
+      "log_rho_3h",
+      "altitude_km_mean",
+      "latitude_deg_mean",
+      "abs_latitude_deg_mean",
+      "lst_sin_mean",
+      "lst_cos_mean",
+      "longitude_sin_mean",
+      "longitude_cos_mean",
+      "kp",
+      "ap",
+      "dst_mean_nt",
+      "f107_prev_day_sfu"
+    ],
+    "lag_hours": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      72
+    ],
+    "solar_quality_control": {
+      "average_inputs": "Original finite positive observations <=400 sfu only",
+      "burst_threshold_sfu": 400.0,
+      "forecast_availability": "Source day is the previous UTC calendar day",
+      "minimum_valid_days": 77,
+      "original_missing_days": "Remain missing; never replaced",
+      "replacement": "Replace burst-flagged daily model inputs with the trailing available-observation mean ending on that source day.",
+      "revision": "solar-qc-v2",
+      "screening_reference": "https://github.com/SWxTREC/pymsis/blob/v0.13.0/pymsis/utils.py",
+      "window_calendar_days": 81
+    },
+    "tabular_columns": [
+      "log_rho_3h",
+      "altitude_km_mean",
+      "latitude_deg_mean",
+      "abs_latitude_deg_mean",
+      "lst_sin_mean",
+      "lst_cos_mean",
+      "longitude_sin_mean",
+      "longitude_cos_mean",
+      "kp",
+      "ap",
+      "dst_mean_nt",
+      "f107_prev_day_sfu",
+      "log_rho_3h_lag3h",
+      "kp_lag3h",
+      "ap_lag3h",
+      "dst_mean_nt_lag3h",
+      "log_rho_3h_lag6h",
+      "kp_lag6h",
+      "ap_lag6h",
+      "dst_mean_nt_lag6h",
+      "log_rho_3h_lag12h",
+      "kp_lag12h",
+      "ap_lag12h",
+      "dst_mean_nt_lag12h",
+      "log_rho_3h_lag24h",
+      "kp_lag24h",
+      "ap_lag24h",
+      "dst_mean_nt_lag24h",
+      "log_rho_3h_lag48h",
+      "kp_lag48h",
+      "ap_lag48h",
+      "dst_mean_nt_lag48h",
+      "log_rho_3h_lag72h",
+      "kp_lag72h",
+      "ap_lag72h",
+      "dst_mean_nt_lag72h",
+      "f107_day_minus_2_sfu",
+      "f107_day_minus_3_sfu"
+    ]
+  },
+  "fit_start_utc": "2000-01-01T00:00:00+00:00",
+  "fit_target_end_cutoff_utc": "2008-01-01T00:00:00+00:00",
+  "forecast_horizon_hours": 3,
+  "inputs": {
+    "density_first_month": "2000-07",
+    "density_last_month": "2010-09",
+    "driver_first_year": 2000,
+    "driver_last_year": 2010,
+    "gfz_relative_path": "drivers_raw/Kp_ap_Ap_SN_F107_since_1932.txt",
+    "omni_relative_directory": "drivers_raw"
+  },
+  "limitations": [
+    "Historical publication times were not verified.",
+    "Known-trajectory results assume recorded future geometry and sampling.",
+    "Storm intervals are not independent storm events.",
+    "No test-based changes to settings, thresholds, or date boundaries."
+  ],
+  "metrics": {
+    "comparison_cohorts": [
+      "full eligible tabular cohort",
+      "common LSTM-compatible cohort"
+    ],
+    "non_storm": "target interval Kp < 5",
+    "primary": "natural-log density RMSE",
+    "report_sample_counts": true,
+    "secondary": [
+      "density MAE",
+      "density RMSE",
+      "mean signed log-error"
+    ],
+    "storm": "target interval Kp >= 5"
+  },
+  "model_settings": {
+    "arf": {
+      "drift_delta": 0.001,
+      "fit": "one chronological pass through all eligible pretest labels",
+      "parameters": {
+        "aggregation_method": "mean",
+        "disable_weighted_vote": true,
+        "grace_period": 50,
+        "lambda_value": 6,
+        "leaf_prediction": "mean",
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "max_size": 32.0,
+        "memory_estimate_period": 2000,
+        "n_models": 5,
+        "seed": 42
+      },
+      "target": "next log-density minus current log-density",
+      "test_initialization": "identical frozen and online copies",
+      "warning_delta": 0.01
+    },
+    "gradient_boosting": {
+      "categorical_features": "from_dtype",
+      "early_stopping": false,
+      "interaction_cst": null,
+      "l2_regularization": 1.0,
+      "learning_rate": 0.05,
+      "loss": "squared_error",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 200,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 30,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "quantile": null,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "lstm": {
+      "early_stopping": false,
+      "fixed_epochs": 3,
+      "scaler_fit": "unique input rows of pretest training sequences",
+      "settings": {
+        "batch_size": 64,
+        "early_stopping_patience": 5,
+        "gradient_clip_norm": 1.0,
+        "learning_rate": 0.001,
+        "lstm_units": 32,
+        "maximum_epochs": 30,
+        "seed": 42,
+        "sequence_length": 25
+      },
+      "target": "next log-density minus current log-density"
+    },
+    "nrlmsis": {
+      "ap_column_order": [
+        "ap_daily_forecast",
+        "ap_current_forecast",
+        "ap_minus_3h",
+        "ap_minus_6h",
+        "ap_minus_9h",
+        "ap_mean_minus_12_to_33h",
+        "ap_mean_minus_36_to_57h"
+      ],
+      "automatic_historical_driver_lookup": false,
+      "daily_ap": "Observed completed intervals plus persistence for the remainder of the target UTC day",
+      "future_ap": "persistence of the latest completed interval",
+      "geomagnetic_activity": -1,
+      "model": "NRLMSISE-00",
+      "version": 0
+    },
+    "nrlmsis_calibration": {
+      "fit": "mean pretest raw log-prediction minus observed log-density",
+      "online_alpha": 0.05,
+      "online_initialization": "same pretest bias as fixed calibration",
+      "weighting": "equal weight per eligible three-hour interval"
+    }
+  },
+  "models_by_case": {
+    "delay3h": [
+      "persistence",
+      "gradient_boosting",
+      "lstm",
+      "arf_frozen",
+      "arf_online"
+    ],
+    "known_trajectory": [
+      "nrlmsis_raw",
+      "nrlmsis_fixed_calibration",
+      "nrlmsis_online_calibration",
+      "gradient_boosting"
+    ],
+    "zero_delay": [
+      "persistence",
+      "gradient_boosting",
+      "lstm",
+      "arf_frozen",
+      "arf_online"
+    ]
+  },
+  "online_protocol": {
+    "gaps": "retain state; do not invent labels",
+    "label_availability": "target interval end; retrospective assumption",
+    "pretest_pending_labels": "consume all available pretest labels before testing",
+    "test_hyperparameter_tuning": false,
+    "update_stream": "completed forecasts in each model's declared cohort"
+  },
+  "primary_case": "zero_delay",
+  "reference_protocol_id": "c69fb7bba0d47633",
+  "schema_version": 1,
+  "secondary_cases": [
+    "delay3h",
+    "known_trajectory"
+  ],
+  "test_interval_end_limit_utc": "2011-01-01T00:00:00+00:00",
+  "test_start_utc": "2008-01-01T00:00:00+00:00",
+  "uncertainty": {
+    "method": "paired occupied-calendar-block bootstrap",
+    "minimum_blocks": 2,
+    "primary_block_days": 7,
+    "primary_pairs": [
+      [
+        "lstm",
+        "gradient_boosting"
+      ],
+      [
+        "lstm",
+        "persistence"
+      ],
+      [
+        "arf_online",
+        "arf_frozen"
+      ],
+      [
+        "lstm",
+        "arf_online"
+      ]
+    ],
+    "replicates": 2000,
+    "seed": 42,
+    "sensitivity_block_days": [
+      3,
+      14
+    ],
+    "warn_below_blocks": 10
+  }
+}
